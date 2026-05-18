@@ -1,0 +1,162 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+header {
+    text-align: center;
+    background-color: #0073e6;
+    color: white;
+    padding: 12px;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.calculator-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    width: 100%;
+    padding: 15px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 380px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    text-align: right;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.button {
+    padding: 18px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: 1px solid #d9e5e9;
+    border-radius: 6px;
+}
+
+.button.number {
+    background: white;
+}
+
+.button.number:hover {
+    background: #f0f0f0;
+}
+
+.button.operator {
+    background: blue;
+    color: white;
+}
+
+.button.operator:hover {
+    background: #0073e6;
+}
+
+.button.clear {
+    background: red;
+    color: white;
+}
+
+.button.clear:hover {
+    background: #cc0000;
+}
+
+.button.backspace-home {
+    background: white;
+}
+
+.logout-btn,
+.history-btn {
+    position: absolute;
+    top: 10px;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+    border: none;
+    cursor: pointer;
+}
+
+.logout-btn {
+    left: 10px;
+    background: red;
+    color: white;
+}
+
+.history-btn {
+    right: 10px;
+    background: green;
+    color: white;
+}
+
+.history-popup {
+    display: none;
+    position: fixed;
+    top: 15%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    z-index: 10;
+}
+
+footer {
+    text-align: center;
+    background: #020504;
+    color: #b50511;
+    padding: 10px;
+    font-size: 0.8rem;
+    width: 100%;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .calculator {
+        padding: 15px;
+    }
+
+    .button {
+        padding: 14px;
+        font-size: 0.9rem;
+    }
+
+    input[type="text"] {
+        font-size: 1.2rem;
+    }
+
+    header {
+        font-size: 0.9rem;
+    }
+}
